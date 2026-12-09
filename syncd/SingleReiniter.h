@@ -57,6 +57,8 @@ namespace syncd
 
             void processSwitches();
 
+            void removeDefaultObjects();
+
             void processFdbs();
 
             void processNeighbors();
@@ -119,6 +121,9 @@ namespace syncd
 
             ObjectIdMap m_vidToRidMap;
             ObjectIdMap m_ridToVidMap;
+
+            // default objects removeDefaultObjects removed or tried to
+            ObjectIdMap m_removedDefaultR2V;
 
             StringHash m_oids;
             StringHash m_switches;
