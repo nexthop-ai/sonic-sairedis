@@ -46,6 +46,7 @@ FEC
 FIXME
 FlexCounter
 gbsyncd
+gearsyncd
 GCM
 GRE
 GUID
@@ -182,6 +183,7 @@ dst
 destructor
 dev
 didn
+dlopen
 doesn
 dropcounters
 dropstat
@@ -295,6 +297,7 @@ performTransition
 pfc
 PHY
 phy
+PHYs
 plaintext
 pn
 policer
